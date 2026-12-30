@@ -22,8 +22,8 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
-    "@angular/core": "~20.3.28",
-    "@angular/common": "~20.3.34",
+    "@angular/core": "~20.3.35",
+    "@angular/common": "~20.3.35",
     "@angular/compiler": "~20.3.28",
     "@angular/compiler-cli": "~17.1.0",
     "ng-packagr": "~17.1.0",
